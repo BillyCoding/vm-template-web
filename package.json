@@ -13,6 +13,7 @@
     "build": "next build && xcopy public .next\\standalone\\public /E /I /Y && xcopy .next\\static .next\\standalone\\.next\\static /E /I /Y && if not exist .next\\standalone\\logs mkdir .next\\standalone\\logs",
     "start": "next start",
     "lint": "eslint",
+    "postinstall": "node init.js",
     "docker:build": "docker-manage.bat build",
     "docker:try": "docker-manage.bat try",
     "docker:push": "docker-manage.bat push",

@@ -1,7 +1,7 @@
 (function () {
   try {
     var check = new XMLHttpRequest();
-    check.open('GET', '/vm-template-web/api/logs/check', false); // síncrono pra executar logo no início
+    check.open('GET', '/{{PROJECT_NAME}}/api/logs/check', false); // síncrono pra executar logo no início
     check.setRequestHeader('Accept', 'application/json');
     check.send(null);
 
@@ -27,7 +27,7 @@
 
   try {
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', '/vm-template-web/api/config', false); // síncrono: garante disponibilidade antes da hidratação
+    xhr.open('GET', '/{{PROJECT_NAME}}/api/config', false); // síncrono: garante disponibilidade antes da hidratação
     xhr.setRequestHeader('Accept', 'application/json');
     xhr.send(null);
 

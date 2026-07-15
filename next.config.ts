@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   devIndicators: false,
   reactStrictMode: false,
   output: 'standalone',
-  basePath: '/vm-template-web',
+  basePath: '/{{PROJECT_NAME}}',
 };
 
 export default nextConfig;

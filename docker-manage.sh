@@ -1,5 +1,5 @@
 #!/bin/bash
-IMAGE_NAME="vm-template-web"
+IMAGE_NAME="{{PROJECT_NAME}}"
 REGISTRY="127.0.0.1:0000"
 
 # Obtem a versao do package.json dinamicamente usando Node.js
@@ -37,20 +37,20 @@ case "$1" in
     fi
     
     # Verifica se o arquivo de configuracao existe localmente no computador
-    if [ ! -f "$VMIX_HOME/config/vm-template-web.conf" ]; then
+    if [ ! -f "$VMIX_HOME/config/{{PROJECT_NAME}}.conf" ]; then
         echo ""
         echo "[ERRO] Arquivo de configuracao local nao encontrado em:"
-        echo "$VMIX_HOME/config/vm-template-web.conf"
+        echo "$VMIX_HOME/config/{{PROJECT_NAME}}.conf"
         echo ""
         echo "Por favor, crie o arquivo de configuracao antes de iniciar o container."
         exit 1
     fi
     
     echo "Iniciando container de teste em http://localhost:5000..."
-    echo "Usando arquivo de configuracao: $VMIX_HOME/config/vm-template-web.conf"
+    echo "Usando arquivo de configuracao: $VMIX_HOME/config/{{PROJECT_NAME}}.conf"
     echo "Pressione Ctrl+C no terminal para encerrar o teste."
     echo ""
-    docker run -it --rm -p 5000:5000 -v "$VMIX_HOME/config/vm-template-web.conf:/app/vmix-home/config/vm-template-web.conf" -e VMIX_HOME=/app/vmix-home --name teste-template $IMAGE_NAME:latest
+    docker run -it --rm -p 5000:5000 -v "$VMIX_HOME/config/{{PROJECT_NAME}}.conf:/app/vmix-home/config/{{PROJECT_NAME}}.conf" -e VMIX_HOME=/app/vmix-home --name teste-template $IMAGE_NAME:latest
     ;;
   push)
     echo "Tagueando as imagens para o Registry privado ($REGISTRY)..."

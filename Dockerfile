@@ -1,5 +1,5 @@
 FROM node:20-alpine AS runner
-WORKDIR /app/vmix-home/apps/vm-template-web
+WORKDIR /app/vmix-home/apps/{{PROJECT_NAME}}
 ENV NODE_ENV=production
 ENV VMIX_HOME=/app/vmix-home
 
@@ -18,4 +18,4 @@ ENV PORT=5000
 ENV HOSTNAME="0.0.0.0"
 
 # Valida se o arquivo de configuracao foi montado antes de iniciar o Next.js
-CMD ["sh", "-c", "if [ ! -f /app/vmix-home/config/vm-template-web.conf ]; then echo '[ERRO] Arquivo de configuracao vm-template-web.conf nao encontrado em /app/vmix-home/config/!'; exit 1; fi && node server.js"]
+CMD ["sh", "-c", "if [ ! -f /app/vmix-home/config/{{PROJECT_NAME}}.conf ]; then echo '[ERRO] Arquivo de configuracao {{PROJECT_NAME}}.conf nao encontrado em /app/vmix-home/config/!'; exit 1; fi && node server.js"]

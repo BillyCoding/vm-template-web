@@ -8,7 +8,7 @@ const manifestData = {
   version: pkg.version,
   name: pkg.displayName,
   description: 'Otimize o fluxo da cozinha ao salão com uma gestão operacional de alta precisão.',
-  icon: '/vm-template-web.png',
+  icon: '/{{PROJECT_NAME}}.png',
   primary: '#F97316',
   displayPermission: 0,
 

@@ -122,7 +122,7 @@ public/
 
 ## Configuração de ambiente
 
-Crie um `vm-template-web.conf` na pasta `[VMIX_HOME]/config`:
+Crie um `{{PROJECT_NAME}}.conf` na pasta `[VMIX_HOME]/config`:
 
 ```bash
 # Auth service
@@ -172,7 +172,7 @@ O projeto usa `output: 'standalone'` (Next 16), permitindo deploy com a pasta `.
 > ```bash
 > # Exemplo (bash):
 > cp -r public .next/standalone/public || true
-> mkdir -p .next/vm-template-web/logs || true
+> mkdir -p .next/{{PROJECT_NAME}}/logs || true
 > ```
 
 ### Docker (opcional)
