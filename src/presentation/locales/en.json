@@ -1,0 +1,1250 @@
+{
+  "common": {
+    "account": "Account",
+    "user": "User",
+    "theme": "Theme",
+    "dark-mode": "Dark mode",
+    "language": "Language",
+    "version": "Version",
+    "stores": "Stores",
+    "store": "Store",
+    "filter": "Filter",
+    "edit": "Edit",
+    "delete": "Delete",
+    "disable": "Disable",
+    "reactivate": "Reactivate",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "optional": "Optional",
+    "error": "Error",
+    "try-again": "Try again",
+    "reload": "Reload",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "blocked": "Blocked",
+    "all-status": "All status",
+    "save-updates": "Save changes",
+    "save": "Save",
+    "apply": "Apply",
+    "close": "Close",
+    "printer-none": "No printing",
+    "audit": "Audit",
+    "empty": "Empty",
+    "developed-by": "Developed by",
+    "services": "Services",
+    "service-ok": "Service connected successfully.",
+    "service-loading": "Trying to connect to service.",
+    "service-error": "Could not connect to service.",
+    "server": "Server",
+    "yes": "Yes",
+    "no": "No",
+    "none": "None",
+    "not-selected": "Not selected",
+    "not-printer": "No printing",
+
+    "integration": {
+      "label": "Integration status",
+      "all-status": "All",
+      "integrated": "Integrated",
+      "not-integrated": "Not integrated"
+    },
+
+    "buttons": {
+      "delete": "Delete anyway",
+      "reactivate": "Reactivate"
+    },
+
+    "form-errors": {
+      "companyId": "Company not specified...",
+      "storeId": "Store not specified..."
+    }
+  },
+
+  "welcome": {
+    "title": "Visual Template",
+    "description": "Manage your restaurant with speed: menus, products, locations, and connected peripherals all in one place."
+  },
+
+  "table": {
+    "error": {
+      "title": "Oops! Something went wrong...",
+      "description": "There was a problem processing your request."
+    },
+    "empty": {
+      "title": "Oops! There is nothing here...",
+      "description": "There is nothing to display right now, add new data to start."
+    },
+    "select-all": "Select all on page",
+    "select-row": "Select row"
+  },
+
+  "pagination": {
+    "page": "Page",
+    "of": "of",
+    "previous": "Previous",
+    "next": "Next",
+    "errors": {
+      "load-table": "An error occurred while loading the table."
+    }
+  },
+
+  "sidebar": {
+    "open": "Open sidebar menu",
+    "close": "Close sidebar menu",
+
+    "registrations": "Registrations",
+    "menu": "Menu",
+    "menubooks": "Menus Books",
+    "menus": "Menus",
+    "working-hours": "Working hours",
+    "themes": "Themes",
+    "products": "Products",
+    "templates": "Templates",
+    "questions": "Questions",
+    "locations": "Locations",
+    "production": "Templates",
+    "assembly": "Assembly",
+    "delivery": "Delivery",
+    "peripherals": "Peripherals",
+    "printers": "Printers",
+    "commands": "Commands",
+    "tables": "Tables",
+    "turnstiles": "Turnstiles",
+
+    "reports": "Reports",
+    "orders": "Orders"
+  },
+
+  "auth": {
+    "login": {
+      "title": "Access to panel",
+      "subtitle": "Fill in your details to access the panel",
+      "username": {
+        "label": "User",
+        "placeholder": "Enter your username"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Enter your password"
+      },
+      "submit": "Enter"
+    },
+    "logout": {
+      "title": "Logout"
+    }
+  },
+
+  "commands": {
+    "create-command": "New command",
+    "release-consumption": "Release consumption",
+
+    "audit": {
+      "description": "Check the changes log of this command.",
+      "suffix": "the command"
+    },
+
+    "form-errors": {
+      "numeroComandaInicial": "Invalid number.",
+      "numeroComandaFinal": "Invalid number."
+    },
+
+    "registration": {
+      "title": "Register commands",
+      "description": "Register using a range of numbers.",
+      "start-number": "Starting number",
+      "end-number": "Ending number",
+      "until": "Until",
+      "create-button": "Register {{count}} commands",
+      "success": "Commands created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit command",
+      "description": "Adjust the command details.",
+      "number": "Command number",
+      "consumption": "Consumption ID",
+      "code": "Code",
+      "blocked-description": "The turnstile will not accept this command.",
+      "success": "Command edited successfully!",
+
+      "form-errors": {
+        "ativo": "What is the status of the command?",
+        "bloqueado": "Is the command blocked?",
+        "numeroComanda": "Command not identified..."
+      }
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "Command #{{count}} will be disabled and will not be available for use.",
+      "success": "Command deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate command?",
+      "description": "Command #{{count}} will be reactivated and will be available for use.",
+      "success": "Command reactivated successfully!"
+    }
+  },
+
+  "menubooks": {
+    "create-menubook": "New menu book",
+    "details": "Details",
+    "imageName": "Icon",
+    "name": "Name",
+    "theme": "Theme",
+    "menu": "Menu",
+    "pdvSale": "POS sale",
+    "display": "Visibility",
+    "public": "Public",
+    "private": "Private",
+
+    "placeholder": {
+      "name": "Ex: Pizzaria Menu Book",
+      "imageName": "Ex: pizzaria_menubook.png",
+      "theme": "Select theme...",
+      "menu": "Select menu..."
+    },
+
+    "form-errors": {
+      "name": "What is the name of the menu book?",
+      "theme": "What is the theme of the menu book?",
+      "menu": "What is the menu of the menu book?",
+      "imageName": "What is the icon of the menu book?"
+    },
+
+    "audit": {
+      "description": "Check the changes log of this menu book.",
+      "suffix": "the menu book"
+    },
+
+    "registration": {
+      "title": "Create menu book",
+      "description": "Add menu book information to register.",
+      "create-button": "Register menu book",
+      "success": "Menu book created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit menu book",
+      "description": "Adjust the menu book details.",
+      "success": "Menu book edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The menu book will be disabled and will not be available for use.",
+      "success": "Menu book deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate menu book?",
+      "description": "The menu book will be reactivated and will be available for use.",
+      "success": "Menu book reactivated successfully!"
+    },
+
+    "private-title": "Private display",
+    "private-description": "Will not be shown on public panels.",
+
+    "posSell-title": "POS sale",
+    "posSell-description": "The menu book will have POS sale."
+  },
+
+  "menus": {
+    "create-menu": "New menu",
+    "name": "Name",
+    "type": "Type",
+    "sequency_of_week": "Days of the week",
+    "origin_product": "Origin product",
+    "image": "Image",
+    "enter": "Enter menu",
+    "items-count": "Items",
+    "subitems": "Menu Items",
+    "no-items": "No items found",
+    "no-items-description": "This menu has no items registered.",
+    "no-image": "No image",
+    "origin": "Origin",
+    "sequence": "Seq.",
+    "description": "Description",
+    "status": "Status",
+    "actions": "Actions",
+    "back": "Back",
+    "error-fetching": "Error loading submenu data.",
+    "code-abbrev": "Code",
+    "auto-abbrev": "Auto.",
+    "no-origin": "No origin",
+    "add-item": "Add item",
+    "add-item-description": "Add a new menu item.",
+    "update-item": "Edit item",
+    "update-item-description": "Edit the menu item details.",
+    "item-description": "Item description",
+    "item-type": "Item type",
+    "link-menu": "Linked menu",
+    "link-menu-placeholder": "Select menu",
+    "image-name": "Image name",
+    "image-name-placeholder": "Ex: soda.png",
+    "item-increment": "Increment",
+    "item-increment-placeholder": "0.00",
+    "item-composition": "Composition",
+    "item-composition-placeholder": "0.00",
+    "save-item": "Save item",
+    "remove-item": "Remove item",
+    "saved-items": "Saved items",
+    "unsaved-items": "Unsaved items",
+    "pdv-function": "Function number",
+
+    "types": {
+      "DIA": "Day",
+      "PADRAO": "Standard",
+      "COMBO": "Combo",
+      "PRODUTO": "Product",
+      "MENU": "Menu",
+      "PDV": "POS"
+    },
+
+    "placeholder": {
+      "name": "Ex: Drinks"
+    },
+
+    "form-errors": {
+      "name": "Enter the menu name",
+      "sequenceOfWeek": "Enter the days of the week",
+      "type": "Enter the menu type",
+      "origem-required": "Enter the origin product",
+      "proximo-menu-required": "Select the linked menu",
+      "pdv-required": "Enter the function number",
+      "produto-required": "Select the origin product",
+      "composicao-required": "Enter the composition",
+      "incremento-invalido": "Invalid increment value"
+    },
+
+    "audit": {
+      "description": "Check the changes log of this menu.",
+      "suffix": "the menu"
+    },
+
+    "registration": {
+      "title": "Register menus",
+      "description": "Enter new menu details.",
+      "create-button": "Register",
+      "success": "Menu created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit menu",
+      "description": "Adjust menu details.",
+      "success": "Menu edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The menu will be disabled and will not be available for use.",
+      "success": "Menu deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate menu?",
+      "description": "The menu will be reactivated and will be available for use.",
+      "success": "Menu reactivated successfully!"
+    }
+  },
+
+  "themes": {
+    "create-theme": "New theme",
+    "id": "Identifier",
+    "tag": "Tag",
+    "title": "Title",
+    "colors": "Colors",
+    "status": "Status",
+    "corPrimaria": "Primary color",
+    "botaoPrimario": "Primary button",
+    "corSecundaria": "Secondary color",
+    "botaoSecundario": "Secondary button",
+
+    "search-tag": "Search by tag",
+    "search-title": "Search by title",
+
+    "audit": {
+      "description": "Check the changes log of this theme.",
+      "suffix": "the theme"
+    },
+
+    "placeholder": {
+      "tag": "Ex: TRATTORIA_THEME",
+      "title": "Ex: Trattoria Theme",
+      "select": "Select theme",
+      "corPrimaria": "#000000",
+      "botaoPrimario": "#000000",
+      "corSecundaria": "#000000",
+      "botaoSecundario": "#000000"
+    },
+
+    "form-errors": {
+      "titulo": "Title must be at least 2 characters.",
+      "descricao": "Description must be at least 2 characters.",
+      "corPrimaria": "Enter the primary color",
+      "botaoPrimario": "Enter the primary button color",
+      "corSecundaria": "Enter the secondary color",
+      "botaoSecundario": "Enter the secondary button color"
+    },
+
+    "registration": {
+      "title": "Register themes",
+      "description": "Enter new theme details.",
+      "create-button": "Register",
+      "success": "Theme created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit theme",
+      "description": "Adjust theme details.",
+      "success": "Theme edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The theme will be disabled and will not be available for use.",
+      "success": "Theme deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate theme?",
+      "description": "The theme will be reactivated and will be available for use.",
+      "success": "Theme reactivated successfully!"
+    }
+  },
+
+  "printers": {
+    "create-printer": "New printer",
+    "id": "Identifier",
+    "tag": "Tag",
+    "title": "Title",
+    "consumption": "Consumption",
+    "status": "Status",
+    "print-test": "Print test",
+
+    "search-tag": "Search by tag",
+    "search-title": "Search by title",
+
+    "audit": {
+      "description": "Check the changes log of this printer.",
+      "suffix": "the printer"
+    },
+
+    "placeholder": {
+      "tag": "Ex: PROD_TRATTORIA_PRINTER",
+      "title": "Ex: Trattoria Template",
+      "select": "Select printer"
+    },
+
+    "registration": {
+      "title": "Register printers",
+      "description": "Enter new printer details.",
+      "create-button": "Register",
+      "success": "Printer created successfully!",
+
+      "form-errors": {
+        "nome": "Real name must be at least 2 characters.",
+        "descricao": "Nickname must be at least 2 characters."
+      }
+    },
+
+    "edit": {
+      "title": "Edit printer",
+      "description": "Adjust printer details.",
+      "success": "Printer edited successfully!",
+
+      "form-errors": {
+        "nome": "Real name must be at least 2 characters.",
+        "descricao": "Nickname must be at least 2 characters.",
+        "ativo": "Enter printer status."
+      }
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The printer will be disabled and will not be available for use.",
+      "success": "Printer deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate printer?",
+      "description": "The printer will be reactivated and will be available for use.",
+      "success": "Printer reactivated successfully!"
+    }
+  },
+
+  "tables": {
+    "create-table": "New table",
+    "table-number": "Table number",
+
+    "search": "Search by number",
+
+    "audit": {
+      "description": "Check the changes log of this table.",
+      "suffix": "the table"
+    },
+
+    "form-errors": {
+      "numeroMesaInicial": "Invalid number.",
+      "numeroMesaFinal": "Invalid number."
+    },
+
+    "registration": {
+      "title": "Register tables",
+      "description": "Register using a range of numbers.",
+      "start-number": "Starting number",
+      "end-number": "Ending number",
+      "until": "Until",
+      "create-button": "Register {{count}} tables",
+      "success": "Tables created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit table",
+      "description": "Adjust table details.",
+      "blocked-description": "The table cannot be used.",
+      "success": "Table edited successfully!",
+
+      "form-errors": {
+        "nome": "Real name must be at least 2 characters.",
+        "descricao": "Nickname must be at least 2 characters.",
+        "ativo": "Enter table status."
+      }
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The table will be disabled and will not be available for use.",
+      "success": "Table deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate table?",
+      "description": "The table will be reactivated and will be available for use.",
+      "success": "Table reactivated successfully!"
+    }
+  },
+
+  "turnstiles": {
+    "create-turnstile": "New turnstile",
+    "id": "Identifier",
+    "title": "Title",
+    "consumption": "Consumption",
+    "address": "IP",
+    "port": "Port",
+
+    "search": "Search by title...",
+
+    "audit": {
+      "description": "Check the changes log of this turnstile.",
+      "suffix": "the turnstile"
+    },
+
+    "placeholder": {
+      "title": "Ex: Entrance 1"
+    },
+
+    "registration": {
+      "title": "Register turnstiles",
+      "description": "Enter new turnstile details.",
+      "create-button": "Register",
+      "success": "Turnstile created successfully!",
+
+      "form-errors": {
+        "descricao": "Name must be at least 2 characters.",
+        "address": "Enter a valid IP.",
+        "port": "Invalid port"
+      }
+    },
+
+    "edit": {
+      "title": "Edit turnstile",
+      "description": "Adjust turnstile details.",
+      "success": "Turnstile edited successfully!",
+
+      "form-errors": {
+        "descricao": "Name must be at least 2 characters.",
+        "address": "Enter a valid IP.",
+        "port": "Invalid port"
+      }
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The turnstile will be disabled and will not be available for use.",
+      "success": "Turnstile deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate turnstile?",
+      "description": "The turnstile will be reactivated and will be available for use.",
+      "success": "Turnstile reactivated successfully!"
+    }
+  },
+
+  "workinghours": {
+    "create-workinghour": "New working hour",
+    "id": "Identifier",
+    "title": "Title",
+    "openHour": "Open",
+    "closeHour": "Close",
+    "period": "Period",
+    "moment": "Time {{number}}",
+    "copy-workinghour-to": "Copy times from {{current}} to:",
+
+    "search-title": "Search by title",
+
+    "audit": {
+      "description": "Check the changes log of this working hour.",
+      "suffix": "the working hour"
+    },
+
+    "placeholder": {
+      "description": "Ex: Morning shift"
+    },
+
+    "registration": {
+      "title": "Register working hour",
+      "description": "Enter name and period to register.",
+      "create-button": "Register",
+      "success": "Working hour created successfully!",
+
+      "form-errors": {
+        "descricao": "Name must be at least 2 characters.",
+        "horaAbertura": "Enter a valid time.",
+        "horaFechamento": "Enter a valid time.",
+        "horaFechamentoMaior": "Closing time must be after opening time."
+      }
+    },
+
+    "edit": {
+      "title": "Edit working hour",
+      "description": "Adjust working hour details.",
+      "success": "Working hour edited successfully!",
+
+      "form-errors": {
+        "descricao": "Name must be at least 2 characters.",
+        "horaAbertura": "Enter a valid time.",
+        "horaFechamento": "Enter a valid time.",
+        "horaFechamentoMaior": "Closing time must be after opening time."
+      }
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "Are you sure you want to delete this working hour? This action is irreversible and the working hour will be permanently deleted.",
+      "warning": "By deleting a working hour, all linked menus and kiosks will be affected automatically and may stop working according to the defined shift.",
+      "success": "Working hour deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate working hour?",
+      "description": "The working hour will be reactivated and will be available for use.",
+      "success": "Working hour reactivated successfully!"
+    },
+    "timepicker": {
+      "ok": "Confirm",
+      "cancel": "Cancel",
+      "time": "Select time"
+    }
+  },
+
+  "production": {
+    "create-production": "New template",
+    "id": "Identifier",
+    "tag": "Tag",
+    "title": "Title",
+    "type": "Type",
+    "printer": "Printer",
+    "status": "Status",
+    "automatic": "Automatic",
+    "normal": "Normal",
+
+    "search-title": "Search by title...",
+    "search-tag": "Search by tag...",
+
+    "all-types": "All types",
+    "all-productions": "All templates",
+
+    "audit": {
+      "description": "Check the changes log of this template.",
+      "suffix": "the template"
+    },
+
+    "placeholder": {
+      "tag": "Ex: cozinha_trattoria",
+      "select": "Select a template",
+      "title": "Ex: Trattoria template",
+      "printer": "Select printer"
+    },
+
+    "form-errors": {
+      "nome": "Real name must be at least 2 characters.",
+      "descricao": "Nickname must be at least 2 characters.",
+      "ativo": "Enter template status."
+    },
+
+    "automatic-title": "Automatic production",
+    "automatic-description": "This stage will be completed automatically.",
+
+    "registration": {
+      "title": "Register templates",
+      "description": "Enter new template details.",
+      "create-button": "Register",
+      "success": "Template created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit template",
+      "description": "Adjust template details.",
+      "success": "Template edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The template will be disabled and will not be available for use.",
+      "success": "Template deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate template?",
+      "description": "The template will be reactivated and will be available for use.",
+      "success": "Template reactivated successfully!"
+    }
+  },
+
+  "assembly": {
+    "create-assembly": "New assembly",
+    "id": "Identifier",
+    "title": "Title",
+    "tag": "Tag",
+    "type": "Type",
+    "display": "Display",
+    "public": "Public",
+    "private": "Private",
+    "printer": "Printer",
+    "theme": "Theme",
+    "status": "Status",
+    "automatic": "Automatic",
+    "normal": "Normal",
+
+    "search": "Search by name...",
+
+    "all-types": "All types",
+    "all-display": "All displays",
+    "all-assemblies": "All assemblies",
+
+    "placeholder": {
+      "title": "Ex: Trattoria assembly",
+      "tag": "montagem_trattoria",
+      "select": "Select an assembly",
+      "printer": "Select printer",
+      "theme": "Select a theme"
+    },
+
+    "form-errors": {
+      "titulo": "Real name must be at least 2 characters.",
+      "tag": "Enter the location tag.",
+      "descricao": "Nickname must be at least 2 characters.",
+      "themaId": "What is the theme of this assembly location?"
+    },
+
+    "automatic-title": "Automatic assembly",
+    "automatic-description": "This stage will be completed automatically.",
+
+    "private-title": "Private display",
+    "private-description": "Will not be shown on public panels.",
+
+    "registration": {
+      "title": "Register assembly",
+      "description": "Enter assembly location details.",
+      "create-button": "Register",
+      "success": "Assembly location created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit assembly",
+      "description": "Adjust assembly location details.",
+      "success": "Assembly location edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The assembly location will be disabled and will not be available for use.",
+      "success": "Assembly location deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate assembly?",
+      "description": "The assembly location will be reactivated and will be available for use.",
+      "success": "Assembly location reactivated successfully!"
+    },
+
+    "audit": {
+      "description": "Check the changes log of this assembly location.",
+      "suffix": "the assembly place"
+    }
+  },
+
+  "delivery": {
+    "create-delivery": "New delivery",
+    "id": "Identifier",
+    "title": "Title",
+    "tag": "Tag",
+    "type": "Type",
+    "display": "Display",
+    "public": "Public",
+    "private": "Private",
+    "printer": "Printer",
+    "theme": "Theme",
+    "status": "Status",
+    "grouped": "Grouped",
+    "normal": "Normal",
+
+    "search": "Search by name...",
+
+    "all-types": "All types",
+    "all-display": "All displays",
+    "all-deliveries": "All deliveries",
+
+    "placeholder": {
+      "title": "Ex: Trattoria delivery",
+      "tag": "Ex: entrega_trattoria",
+      "select": "Select a delivery"
+    },
+
+    "form-errors": {
+      "tag": "Enter the location tag.",
+      "descricao": "Name must be at least 2 characters.",
+      "themaId": "What is the theme of this delivery location?"
+    },
+
+    "grouped-title": "Grouped delivery",
+    "grouped-description": "This stage will be grouped.",
+
+    "private-title": "Private display",
+    "private-description": "Will not be shown on public panels.",
+
+    "registration": {
+      "title": "Register delivery",
+      "description": "Enter delivery location details.",
+      "create-button": "Register",
+      "success": "Delivery location created successfully!",
+
+      "form-errors": {
+        "nome": "Real name must be at least 2 characters.",
+        "descricao": "Nickname must be at least 2 characters.",
+        "cardapioId": "What is the menu book of this delivery?"
+      }
+    },
+
+    "edit": {
+      "title": "Edit delivery",
+      "description": "Adjust delivery location details.",
+      "success": "Delivery location edited successfully!",
+
+      "form-errors": {
+        "nome": "Real name must be at least 2 characters.",
+        "descricao": "Nickname must be at least 2 characters.",
+        "ativo": "Enter delivery location status."
+      }
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The delivery location will be disabled and will not be available for use.",
+      "success": "Delivery location deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate delivery?",
+      "description": "The delivery will be reactivated and will be available for use.",
+      "success": "Delivery reactivated successfully!"
+    },
+
+    "audit": {
+      "description": "Check the changes log of this delivery location.",
+      "suffix": "the delivery place"
+    }
+  },
+
+  "questions": {
+    "create-question": "New question",
+    "id": "Identifier",
+    "description": "Title",
+    "choices": "Choices",
+    "choices-concat": "From {{min}} to {{max}}",
+    "min-choices": "Min. choices",
+    "max-choices": "Max. choices",
+    "type": "Choice type",
+    "options-quantity": "Options quantity",
+    "qnt-options_one": "{{count}} option",
+    "qnt-options_other": "{{count}} options",
+    "single": "Single",
+    "multiple": "Multiple",
+    "status": "Status",
+
+    "search": "Search by title...",
+
+    "all-types": "All types",
+
+    "details": "Question details",
+    "options": "Choice options",
+    "add-option": "Add option",
+    "option": {
+      "description": "Description",
+      "image": "Icon",
+      "product": "Linked product",
+      "percent": "Sales percentage",
+
+      "placeholder": {
+        "description": "Ex: Penne",
+        "image": "Ex: penne.png",
+        "product": "Search by automation code",
+        "percent": "0.0"
+      }
+    },
+
+    "select": {
+      "empty": "No options found",
+      "placeholder": "Select a question",
+      "search": "Search question..."
+    },
+
+    "audit": {
+      "description": "Check the changes log of this question.",
+      "suffix": "the question"
+    },
+
+    "placeholder": {
+      "description": "Ex: What kind of pasta?"
+    },
+
+    "form-errors": {
+      "descricao": "Title must be at least 5 characters.",
+      "opcoes": "At least 2 options are required",
+      "percentual": "Required",
+      "percentual-min": "Minimum 0.001%",
+      "percentual-max": "Maximum 100%",
+      "opcao-descricao": "Enter the option description",
+      "percentual-soma-max": "The sum of percentages cannot exceed 100%",
+      "percentual-soma-max-multiselect": "The sum of percentages multiplied by the maximum choices cannot exceed 100%",
+      "percentual-soma-max-singleselect": "The sum of the highest percentages based on maximum choices cannot exceed 100%",
+      "min": "Minimum 0",
+      "max": "Minimum 1",
+      "max-excede-opcoes": "The maximum choices exceeds the number of unique options."
+    },
+
+    "registration": {
+      "title": "Register question",
+      "description": "Enter question details.",
+      "create-button": "Register question",
+      "success": "Question created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit question",
+      "description": "Adjust question details.",
+      "success": "Question edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The question will be disabled and will not be available for use.",
+      "success": "Question deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate question?",
+      "description": "The question will be reactivated and will be available for use.",
+      "success": "Question reactivated successfully!"
+    }
+  },
+
+  "audit": {
+    "created": "created",
+    "updated": "edited",
+    "disabled": "disabled"
+  },
+
+  "products": {
+    "form-errors": {
+      "descricao-max": "Custom description must be at most 200 characters.",
+      "template-required": "Select a template",
+      "percentual-soma-max": "The sum of percentages cannot exceed 100%",
+      "template": "Select template",
+      "codigo": "Enter codes"
+    },
+    "search": "Ex: Condensed milk",
+    "search_placeholder": "Search by code, id or description...",
+    "search_input_placeholder": "Type to search...",
+    "search_description_placeholder": "Search by description...",
+    "searching": "Searching products...",
+    "no_products_found": "No products found.",
+    "type_to_search": "Type something to search.",
+    "results": "Products",
+    "code_label": "Code: {{code}}",
+    "code": "Code",
+    "dialog": {
+      "empty_title": "No products linked",
+      "empty_description": "This template has no associated products so far.",
+      "error_title": "Error loading products",
+      "error_description": "Could not load the products for this template.",
+      "try_again": "Try again"
+    },
+
+    "fuel": "Fuel",
+    "kit": "Kit",
+
+    "add": "Additionals",
+    "info": "Information",
+    "description": "Description",
+    "description-description": "Customize product description in menu.",
+    "priority": {
+      "title": "Priority",
+      "description": "Define the production priority of this product.",
+      "values": {
+        "SEM_PRIORIDADE": "No priority",
+        "BAIXA_PRIORIDADE": "Low priority",
+        "MEDIA_PRIORIDADE": "Medium priority",
+        "ALTA_PRIORIDADE": "High priority"
+      }
+    },
+    "preparation": {
+      "title": "Preparation",
+      "description": "Define the preparation order of this product.",
+      "values": {
+        "ULTIMO": "Last",
+        "PRIMEIRO": "First"
+      }
+    },
+    "template": {
+      "title": "Template",
+      "description": "Define the template used for this product."
+    },
+
+    "placeholder": {
+      "priority": "Select priority",
+      "preparation": "Select preparation",
+      "template": "Select template",
+      "description": "Custom product description."
+    },
+
+    "questions": {
+      "percent": "Percentage",
+      "add-button": "Add question",
+      "max-limit-warning": "Maximum limit of 20 questions reached!"
+    },
+
+    "save": {
+      "success": "Product saved successfully!",
+      "error": "Error saving product"
+    },
+    "bulk-template": {
+      "button": "Bulk apply template",
+      "title": "Bulk apply template",
+      "description": "Select a CSV file with the list of product codes and define the configurations to bulk apply the template.",
+      "template": "Template",
+      "prioridade": "Priority",
+      "preparo": "Preparation",
+      "csv-file": "CSV File",
+      "csv-file-description": "Select the .csv file containing the codes.",
+      "csv-file-placeholder": "Select csv file",
+      "success": "Template bulk applied successfully!",
+      "error": "Error bulk applying template.",
+      "invalid-csv": "CSV file does not contain valid numbers.",
+      "no-codes": "No product codes identified in file.",
+      "select-template": "Select a template...",
+      "remove-and-import-other": "Remove and import another",
+      "codes-list": "Imported codes",
+      "code-type": {
+        "title": "Code type in CSV",
+        "description": "Define the type of code listed in CSV file.",
+        "values": {
+          "CODIGO_INTERNO": "Internal code",
+          "CODIGO_AUTOMACAO": "Automation code"
+        }
+      },
+      "overwrite": {
+        "title": "Overwrite existing",
+        "description": "Replace configurations of products that already have a defined template."
+      },
+      "result-title": "Processing completed",
+      "result-description": "The template was bulk applied to the identified products. Check processing summary:",
+      "total-received": "Received",
+      "received-desc": "Total codes identified in CSV file.",
+      "total-created": "Created",
+      "created-desc": "New products configured with template.",
+      "total-updated": "Updated",
+      "updated-desc": "Products that had their configurations updated.",
+      "total-ignored": "Ignored",
+      "ignored-desc": "Existing products that were ignored (not overwritten).",
+      "not-found-codes": "Codes not found",
+      "not-found-desc": "Codes listed in CSV that do not exist in database.",
+      "ignored-existing-codes": "Ignored existing codes",
+      "ignored-existing-desc": "Products that already existed and were kept without changes.",
+      "finish-button": "Finish"
+    }
+  },
+
+  "templates": {
+    "create-template": "New template",
+    "id": "Identifier",
+    "tag": "Tag",
+    "title": "Title",
+    "production-place": "Template",
+    "assembly-place": "Assembly",
+    "delivery-place": "Delivery",
+    "default": "Default",
+
+    "search": "Search here..",
+    "all-templates": "All templates",
+
+    "advanced-filters": {
+      "title": "Advanced filters",
+      "description": "Refine your search.",
+      "button": "Advanced filters"
+    },
+
+    "form-errors": {
+      "tag": "Tag is required",
+      "titulo": "Title is required",
+      "cozinhaId": "Template is required",
+      "montagemId": "Assembly is required",
+      "localEntregaId": "Delivery is required"
+    },
+
+    "audit": {
+      "description": "Check the changes log of this template.",
+      "suffix": "the template"
+    },
+
+    "placeholder": {
+      "tag": "Ex: TRATTORIA_TEMPLATE",
+      "title": "Ex: trattoria template",
+      "select": "Select a template",
+      "production-place": "Select template",
+      "delivery-place": "Select delivery",
+      "assembly-place": "Select assembly"
+    },
+
+    "registration": {
+      "title": "Register template",
+      "description": "Enter new template details.",
+      "create-button": "Register",
+      "success": "Template created successfully!"
+    },
+
+    "edit": {
+      "title": "Edit template",
+      "description": "Adjust template details.",
+      "success": "Template edited successfully!"
+    },
+
+    "delete": {
+      "title": "Do you really want to delete?",
+      "description": "The template will be disabled and will not be available for use.",
+      "success": "Template deleted successfully!"
+    },
+
+    "reactivate": {
+      "title": "Reactivate template?",
+      "description": "The template will be reactivated and will be available for use.",
+      "success": "Template reactivated successfully!"
+    },
+
+    "default-title": "Default",
+    "default-description": "If checked, will be used as default"
+  },
+
+  "data": {
+    "storeId": "Store",
+    "companyId": "Company",
+    "id": "Identifier",
+    "numeroComanda": "Command No.",
+    "numeroConsumo": "Consumption ID",
+    "codigoComanda": "Code",
+    "bloqueado": "Blocked",
+    "ativo": "Active",
+    "false": "No",
+    "true": "Yes",
+    "name": "Name",
+    "titulo": "Title",
+    "descricao": "Description",
+    "tag": "Tag",
+    "numeroMesa": "Table No.",
+    "impressora": "Printer",
+    "thema": "Theme",
+    "oculta": "Private display",
+    "entregaAgrupada": "Grouped delivery",
+    "obrigaImpressao": "Has printing",
+    "producaoAutomatica": "Automatic production",
+    "horaAbertura": "Opening hour",
+    "horaFechamento": "Closing hour",
+    "address": "IP",
+    "port": "Port",
+    "codigoAutomacao": "Code",
+    "digitoId": "Digit",
+    "seqEmbalagem": "Packaging Seq.",
+    "preco": "Price",
+    "produtoId": "Internal code",
+    "corPrimaria": "Primary color",
+    "botaoPrimario": "Primary button",
+    "corSecundaria": "Secondary color",
+    "botaoSecundario": "Secondary button",
+    "cozinha": "Template",
+    "montagem": "Assembly",
+    "localEntrega": "Delivery",
+    "padrao": "Default",
+    "type": "Type",
+    "status": "Status",
+    "sequenceOfWeek": "Days of the week",
+    "origem": "Origin",
+    "items": "Items",
+    "min": "Minimum",
+    "max": "Maximum",
+    "opcoes": "Options",
+    "multiSelect": "Multi-select"
+  },
+
+  "errors": {
+    "auth": {
+      "username": {
+        "required": "Enter username.",
+        "max": "Username must be at most 40 characters."
+      },
+      "password": {
+        "required": "Enter password.",
+        "max": "Password must be at most 40 characters."
+      },
+      "invalidCredentials": "Invalid username or password.",
+      "blocked": "User blocked. Contact the administrator."
+    },
+    "unexpected": "An unexpected error occurred. Try again.",
+    "connection_failed": "Could not connect to the server."
+  },
+
+  "error": {
+    "product": {
+      "pergunta": {
+        "porcentagemTotalExcedida": "The sum of percentages cannot exceed 100%"
+      }
+    },
+    "montagem": {
+      "already": {
+        "deleted": "Assembly is already disabled."
+      }
+    },
+    "menu": {
+      "already": {
+        "blocked": "Menu is already blocked."
+      }
+    }
+  },
+
+  "The login is not valid or incorrect!": "Invalid username or password.",
+  "Senha inválida": "Invalid username or password.",
+  "No message available": "An unexpected error occurred."
+}

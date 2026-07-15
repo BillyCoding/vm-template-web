@@ -1,0 +1,13 @@
+services:
+  vm-template:
+    image: 127.0.0.1:0000/vm-template-web:latest
+    container_name: vm-template-web
+    ports:
+      - '0000:0000'
+    environment:
+      - VMIX_HOME=/app/vmix-home
+      - NODE_ENV=production
+    volumes:
+      # Mapeia o arquivo de configuracao usando a variavel de ambiente VMIX_HOME
+      - ${VMIX_HOME}/config/vm-template-web.conf:/app/vmix-home/config/vm-template-web.conf
+    restart: always

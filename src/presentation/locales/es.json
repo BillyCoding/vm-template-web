@@ -1,0 +1,1250 @@
+{
+  "common": {
+    "account": "Cuenta",
+    "user": "Usuario",
+    "theme": "Tema",
+    "dark-mode": "Modo oscuro",
+    "language": "Idioma",
+    "version": "Versión",
+    "stores": "Tiendas",
+    "store": "Tienda",
+    "filter": "Filtrar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "disable": "Desactivar",
+    "reactivate": "Reactivar",
+    "cancel": "Cancelar",
+    "loading": "Cargando...",
+    "optional": "Opcional",
+    "error": "Error",
+    "try-again": "Intentar nuevamente",
+    "reload": "Recargar",
+    "status": "Estado",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "blocked": "Bloqueado",
+    "all-status": "Todos los estados",
+    "save-updates": "Guardar cambios",
+    "save": "Guardar",
+    "apply": "Aplicar",
+    "close": "Cerrar",
+    "printer-none": "Sin impresión",
+    "audit": "Auditoría",
+    "empty": "Vacío",
+    "developed-by": "Desarrollado por",
+    "services": "Servicios",
+    "service-ok": "Servicio conectado con éxito.",
+    "service-loading": "Intentando conectar al servicio.",
+    "service-error": "No se pudo conectar al servicio.",
+    "server": "Servidor",
+    "yes": "Sí",
+    "no": "No",
+    "none": "Ninguno",
+    "not-selected": "No informado",
+    "not-printer": "Sin impresión",
+
+    "integration": {
+      "label": "Estado de integración",
+      "all-status": "Todos",
+      "integrated": "Integrado",
+      "not-integrated": "No integrado"
+    },
+
+    "buttons": {
+      "delete": "Eliminar de todos modos",
+      "reactivate": "Reactivar"
+    },
+
+    "form-errors": {
+      "companyId": "Compañía no informada...",
+      "storeId": "Tienda no informada..."
+    }
+  },
+
+  "welcome": {
+    "title": "Visual Template",
+    "description": "Administra tu restaurante con agilidad: menús, productos, ubicaciones y periféricos conectados en un solo lugar."
+  },
+
+  "table": {
+    "error": {
+      "title": "¡Ups! Algo salió mal...",
+      "description": "Hubo un problema al procesar su solicitud."
+    },
+    "empty": {
+      "title": "¡Ups! No hay nada aquí...",
+      "description": "No hay nada para visualizar ahora, agregue nuevos datos para comenzar."
+    },
+    "select-all": "Seleccionar todos de la página",
+    "select-row": "Seleccionar fila"
+  },
+
+  "pagination": {
+    "page": "Página",
+    "of": "de",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "errors": {
+      "load-table": "Ocurrió un error al cargar la tabla."
+    }
+  },
+
+  "sidebar": {
+    "open": "Abrir menú lateral",
+    "close": "Cerrar menu lateral",
+
+    "registrations": "Registros",
+    "menu": "Menú",
+    "menubooks": "Cartas",
+    "menus": "Menús",
+    "working-hours": "Horario de funcionamiento",
+    "themes": "Temas",
+    "products": "Productos",
+    "templates": "Plantillas",
+    "questions": "Preguntas",
+    "locations": "Ubicaciones",
+    "production": "Cocinas",
+    "assembly": "Montaje",
+    "delivery": "Entrega",
+    "peripherals": "Periféricos",
+    "printers": "Impresoras",
+    "commands": "Comandas",
+    "tables": "Mesas",
+    "turnstiles": "Torniquetes",
+
+    "reports": "Informes",
+    "orders": "Pedidos"
+  },
+
+  "auth": {
+    "login": {
+      "title": "Acceso al panel",
+      "subtitle": "Completa tus datos para acceder al panel",
+      "username": {
+        "label": "Usuario",
+        "placeholder": "Ingresa tu usuario"
+      },
+      "password": {
+        "label": "Contraseña",
+        "placeholder": "Ingresa tu contraseña"
+      },
+      "submit": "Entrar"
+    },
+    "logout": {
+      "title": "Salir"
+    }
+  },
+
+  "commands": {
+    "create-command": "Nueva comanda",
+    "release-consumption": "Liberar consumo",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta comanda.",
+      "suffix": "la comanda"
+    },
+
+    "form-errors": {
+      "numeroComandaInicial": "Número inválido.",
+      "numeroComandaFinal": "Número inválido."
+    },
+
+    "registration": {
+      "title": "Registro de comandas",
+      "description": "Registra utilizando un rango de números.",
+      "start-number": "Número inicial",
+      "end-number": "Número final",
+      "until": "Hasta",
+      "create-button": "Registrar {{count}} comandas",
+      "success": "¡Comandas creadas con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar comanda",
+      "description": "Ajusta la información de la comanda.",
+      "number": "Número de comanda",
+      "consumption": "ID Consumo",
+      "code": "Código",
+      "blocked-description": "El torniquete no aceptará la comanda.",
+      "success": "¡Comanda editada con éxito!",
+
+      "form-errors": {
+        "ativo": "¿Cuál es el estado de la comanda?",
+        "bloqueado": "¿La comanda está bloqueada?",
+        "numeroComanda": "Comanda no identificada..."
+      }
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La comanda #{{count}} será desactivada y no estará disponible para uso.",
+      "success": "¡Comanda eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar comanda?",
+      "description": "La comanda #{{count}} será reactivada y estará disponible para uso.",
+      "success": "¡Comanda reactivada con éxito!"
+    }
+  },
+
+  "menubooks": {
+    "create-menubook": "Nueva carta",
+    "details": "Detalles",
+    "imageName": "Icono",
+    "name": "Nombre",
+    "theme": "Tema",
+    "menu": "Menú",
+    "pdvSale": "Venta en PDV",
+    "display": "Visibilidad",
+    "public": "Público",
+    "private": "Privado",
+
+    "placeholder": {
+      "name": "Ej: Carta de Pizzería",
+      "imageName": "Ej: pizzería_carta.png",
+      "theme": "Seleccione el tema...",
+      "menu": "Seleccione el menú..."
+    },
+
+    "form-errors": {
+      "name": "¿Cuál es el nombre de la carta?",
+      "theme": "¿Cuál es el tema de la carta?",
+      "menu": "¿Cuál es el menú de la carta?",
+      "imageName": "¿Cuál es el icono de la carta?"
+    },
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta carta.",
+      "suffix": "la carta"
+    },
+
+    "registration": {
+      "title": "Crear carta",
+      "description": "Agregue la información de la carta para registrar.",
+      "create-button": "Registrar carta",
+      "success": "¡Carta creada con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar carta",
+      "description": "Ajuste la información de la carta.",
+      "success": "¡Carta editada con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La carta será desactivada y no estará disponible para uso.",
+      "success": "¡Carta eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar carta?",
+      "description": "La carta será reactivada y estará disponible para uso.",
+      "success": "¡Carta reactivada con éxito!"
+    },
+
+    "private-title": "Exhibición privada",
+    "private-description": "No se mostrará en los paneles públicos.",
+
+    "posSell-title": "Venda en PDV",
+    "posSell-description": "La carta tendrá venta en PDV."
+  },
+
+  "menus": {
+    "create-menu": "Nuevo menú",
+    "name": "Nombre",
+    "type": "Tipo",
+    "sequency_of_week": "Días de la semana",
+    "origin_product": "Producto de origen",
+    "image": "Imagen",
+    "enter": "Entrar al menú",
+    "items-count": "Artículos",
+    "subitems": "Submenús del Menú",
+    "no-items": "Ningún artículo encontrado",
+    "no-items-description": "Este menú no tiene artículos registrados.",
+    "no-image": "Sin imagen",
+    "origin": "Origen",
+    "sequence": "Sec.",
+    "description": "Descripción",
+    "status": "Estado",
+    "actions": "Acciones",
+    "back": "Volver",
+    "error-fetching": "Error al cargar los datos del submenú.",
+    "code-abbrev": "Cód.",
+    "auto-abbrev": "Auto.",
+    "no-origin": "Sin origen",
+    "add-item": "Agregar artículo",
+    "add-item-description": "Agregue un nuevo artículo al menú.",
+    "update-item": "Editar artículo",
+    "update-item-description": "Edite la información del artículo del menú.",
+    "item-description": "Descripción del artículo",
+    "item-type": "Tipo de artículo",
+    "link-menu": "Menú vinculado",
+    "link-menu-placeholder": "Seleccione el menú",
+    "image-name": "Nombre de la imagen",
+    "image-name-placeholder": "Ej: refresco.png",
+    "item-increment": "Incremento",
+    "item-increment-placeholder": "0,00",
+    "item-composition": "Composición",
+    "item-composition-placeholder": "0,00",
+    "save-item": "Guardar artículo",
+    "remove-item": "Eliminar artículo",
+    "saved-items": "Artículos guardados",
+    "unsaved-items": "Artículos no guardados",
+    "pdv-function": "Número de función",
+
+    "types": {
+      "DIA": "Día",
+      "PADRAO": "Estándar",
+      "COMBO": "Combo",
+      "PRODUTO": "Producto",
+      "MENU": "Menú",
+      "PDV": "POS"
+    },
+
+    "placeholder": {
+      "name": "Ej: Bebidas"
+    },
+
+    "form-errors": {
+      "name": "Informe el nombre del menú",
+      "sequenceOfWeek": "Informe los días de la semana",
+      "type": "Informe el tipo del menú",
+      "origem-required": "Informe el producto de origen",
+      "proximo-menu-required": "Seleccione el menú vinculado",
+      "pdv-required": "Ingrese el número de la función",
+      "produto-required": "Seleccione el producto de origen",
+      "composicao-required": "Ingrese la composición",
+      "incremento-invalido": "Valor de incremento inválido"
+    },
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de este menú.",
+      "suffix": "el menú"
+    },
+
+    "registration": {
+      "title": "Registro de menús",
+      "description": "Ingresa la información del nuevo menú.",
+      "create-button": "Registrar",
+      "success": "¡Menú creado con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar menú",
+      "description": "Ajuste las informaciones del menú.",
+      "success": "¡Menú editado con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "El menú será desactivado y no estará disponible para uso.",
+      "success": "¡Menú eliminado con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar menú?",
+      "description": "El menú será reactivado y estará disponible para uso.",
+      "success": "¡Menú reactivado con éxito!"
+    }
+  },
+
+  "themes": {
+    "create-theme": "Nuevo tema",
+    "id": "Identificador",
+    "tag": "Tag",
+    "title": "Título",
+    "colors": "Colores",
+    "status": "Estado",
+    "corPrimaria": "Color primario",
+    "botaoPrimario": "Botón primario",
+    "corSecundaria": "Color secundario",
+    "botaoSecundario": "Botón secundario",
+
+    "search-tag": "Busque por tag",
+    "search-title": "Busque por título",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de este tema.",
+      "suffix": "el tema"
+    },
+
+    "placeholder": {
+      "tag": "Ej: TRATTORIA_THEME",
+      "title": "Ej: Tema de trattoria",
+      "select": "Seleccione un tema",
+      "corPrimaria": "#000000",
+      "botaoPrimario": "#000000",
+      "corSecundaria": "#000000",
+      "botaoSecundario": "#000000"
+    },
+
+    "form-errors": {
+      "titulo": "El título debe contener al menos 2 caracteres.",
+      "descricao": "La descripción debe contener al menos 2 caracteres.",
+      "corPrimaria": "Informe el color primario",
+      "botaoPrimario": "Informe el botón primario",
+      "corSecundaria": "Informe el color secundario",
+      "botaoSecundario": "Informe el botón secundario"
+    },
+
+    "registration": {
+      "title": "Registro de temas",
+      "description": "Ingresa la información del nuevo tema.",
+      "create-button": "Registrar",
+      "success": "¡Tema creado con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar tema",
+      "description": "Ajuste las informaciones del tema.",
+      "success": "¡Tema editado con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "El tema será desactivado y no estará disponible para uso.",
+      "success": "¡Tema eliminado con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar tema?",
+      "description": "El tema será reactivado y estará disponible para uso.",
+      "success": "¡Tema reactivado con éxito!"
+    }
+  },
+
+  "printers": {
+    "create-printer": "Nueva impresora",
+    "id": "Identificador",
+    "tag": "Tag",
+    "title": "Título",
+    "consumption": "Consumo",
+    "status": "Estado",
+    "print-test": "Imprimir prueba",
+
+    "search-tag": "Busque por tag",
+    "search-title": "Busque por título",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta impresora.",
+      "suffix": "la impresora"
+    },
+
+    "placeholder": {
+      "tag": "Ej: PROD_TRATTORIA_PRINTER",
+      "title": "Ej: Cocina de trattoria",
+      "select": "Seleccione la impresora"
+    },
+
+    "registration": {
+      "title": "Registro de impresoras",
+      "description": "Ingresa la información de la nueva impresora.",
+      "create-button": "Registrar",
+      "success": "¡Impresora creada con éxito!",
+
+      "form-errors": {
+        "nome": "El nombre real debe contener al menos 2 caracteres.",
+        "descricao": "El alias debe contener al menos 2 caracteres."
+      }
+    },
+
+    "edit": {
+      "title": "Editar impresora",
+      "description": "Ajuste la información de la impresora.",
+      "success": "¡Impresora editada con éxito!",
+
+      "form-errors": {
+        "nome": "El nombre real debe contener al menos 2 caracteres.",
+        "descricao": "El alias debe contener al menos 2 caracteres.",
+        "ativo": "Informe el estado de la impresora."
+      }
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La impresora será desactivada y no estará disponible para uso.",
+      "success": "¡Impresora eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar impresora?",
+      "description": "La impresora será reactivada y estará disponible para uso.",
+      "success": "¡Impresora reactivada con éxito!"
+    }
+  },
+
+  "tables": {
+    "create-table": "Nueva mesa",
+    "table-number": "Número de mesa",
+
+    "search": "Busque por número",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta mesa.",
+      "suffix": "la mesa"
+    },
+
+    "form-errors": {
+      "numeroMesaInicial": "Número inválido.",
+      "numeroMesaFinal": "Número inválido."
+    },
+
+    "registration": {
+      "title": "Registro de mesas",
+      "description": "Registra utilizando un rango de números.",
+      "start-number": "Número inicial",
+      "end-number": "Número final",
+      "until": "Hasta",
+      "create-button": "Registrar {{count}} mesas",
+      "success": "¡Mesas creadas con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar mesa",
+      "description": "Ajusta la información de la mesa.",
+      "blocked-description": "La mesa no podrá ser utilizada.",
+      "success": "¡Mesa editada con éxito!",
+
+      "form-errors": {
+        "nome": "El nombre real debe contener al menos 2 caracteres.",
+        "descricao": "El alias debe contener al menos 2 caracteres.",
+        "ativo": "Informa el estado de la mesa."
+      }
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La mesa será desactivada y no estará disponible para uso.",
+      "success": "¡Mesa eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar mesa?",
+      "description": "La mesa será reactivada y estará disponible para uso.",
+      "success": "¡Mesa reactivada con éxito!"
+    }
+  },
+
+  "turnstiles": {
+    "create-turnstile": "Nuevo torniquete",
+    "id": "Identificador",
+    "title": "Título",
+    "consumption": "Consumo",
+    "address": "IP",
+    "port": "Puerto",
+
+    "search": "Busque por título...",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de este torniquete.",
+      "suffix": "el torniquete"
+    },
+
+    "placeholder": {
+      "title": "Ej: Entrada 1"
+    },
+
+    "registration": {
+      "title": "Registro de torniquetes",
+      "description": "Ingresa la información del nuevo torniquete.",
+      "create-button": "Registrar",
+      "success": "¡Torniquete creado con éxito!",
+
+      "form-errors": {
+        "descricao": "El nombre debe contener al menos 2 caracteres.",
+        "address": "Ingresa una IP válida.",
+        "port": "Puerto inválido"
+      }
+    },
+
+    "edit": {
+      "title": "Editar torniquete",
+      "description": "Ajusta la información del torniquete.",
+      "success": "¡Torniquete editado con éxito!",
+
+      "form-errors": {
+        "descricao": "El nombre debe contener al menos 2 caracteres.",
+        "address": "Ingresa una IP válida.",
+        "port": "Puerto inválido"
+      }
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "El torniquete será desactivado y no estará disponible para uso.",
+      "success": "¡Torniquete eliminado con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar torniquete?",
+      "description": "El torniquete será reactivado y estará disponible para uso.",
+      "success": "¡Torniquete reactivado con éxito!"
+    }
+  },
+
+  "workinghours": {
+    "create-workinghour": "Nuevo horario",
+    "id": "Identificador",
+    "title": "Título",
+    "openHour": "Apertura",
+    "closeHour": "Cierre",
+    "period": "Período",
+    "moment": "Horario {{number}}",
+    "copy-workinghour-to": "Copiar horarios de {{current}} para:",
+
+    "search-title": "Buscar por título",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de este horario.",
+      "suffix": "el horario"
+    },
+
+    "placeholder": {
+      "description": "Ej: Turno de la mañana"
+    },
+
+    "registration": {
+      "title": "Registro de horario",
+      "description": "Ingresa el nombre y el período para registrar.",
+      "create-button": "Registrar",
+      "success": "¡Horario creado con éxito!",
+
+      "form-errors": {
+        "descricao": "El nombre debe contener al menos 2 caracteres.",
+        "horaAbertura": "Ingresa un horario válido.",
+        "horaFechamento": "Ingresa un horario válido.",
+        "horaFechamentoMaior": "El cierre debe ser posterior a la apertura."
+      }
+    },
+
+    "edit": {
+      "title": "Editar horario",
+      "description": "Ajusta la información del horario.",
+      "success": "¡Horario editado con éxito!",
+
+      "form-errors": {
+        "descricao": "El nombre debe contener al menos 2 caracteres.",
+        "horaAbertura": "Ingresa un horario válido.",
+        "horaFechamento": "Ingresa un horario válido.",
+        "horaFechamentoMaior": "El cierre debe ser posterior a la apertura."
+      }
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "¿Estás seguro de que deseas eliminar este horario? Esta acción es irreversible y el horario se borrará permanentemente.",
+      "warning": "Al eliminar un horario de funcionamiento, todos los menús y terminales vinculados se verán afectados automáticamente y podrían dejar de funcionar según el horario definido.",
+      "success": "¡Horario eliminado con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar horario?",
+      "description": "El horario se reactivará y estará disponible para su uso.",
+      "success": "¡Horario reactivado con éxito!"
+    },
+    "timepicker": {
+      "ok": "Confirmar",
+      "cancel": "Cancelar",
+      "time": "Selecciona el horario"
+    }
+  },
+
+  "production": {
+    "create-production": "Nueva cocina",
+    "id": "Identificador",
+    "tag": "Tag",
+    "title": "Título",
+    "type": "Tipo",
+    "printer": "Impresora",
+    "status": "Estado",
+    "automatic": "Automática",
+    "normal": "Normal",
+
+    "search-title": "Busque por título...",
+    "search-tag": "Busque por tag...",
+
+    "all-types": "Todos los tipos",
+    "all-productions": "Todas las cocinas",
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta cocina.",
+      "suffix": "la cocina"
+    },
+
+    "placeholder": {
+      "tag": "Ej: cocina_trattoria",
+      "select": "Seleccione una cocina",
+      "title": "Ej: Cocina de trattoria",
+      "printer": "Seleccione la impresora"
+    },
+
+    "form-errors": {
+      "nome": "El nombre real debe contener al menos 2 caracteres.",
+      "descricao": "El alias debe contener al menos 2 caracteres.",
+      "ativo": "Informe el estado de la cocina."
+    },
+
+    "automatic-title": "Producción automática",
+    "automatic-description": "Esta etapa se completará automáticamente.",
+
+    "registration": {
+      "title": "Registro de cocinas",
+      "description": "Ingresa la información de la nueva cocina.",
+      "create-button": "Registrar",
+      "success": "¡Cocina creada con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar cocina",
+      "description": "Ajusta la información de la cocina.",
+      "success": "¡Cocina editada con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La cocina será desactivada y no estará disponible para uso.",
+      "success": "¡Cocina eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar cocina?",
+      "description": "La cocina será reactivada y estará disponible para uso.",
+      "success": "¡Cocina reactivada con éxito!"
+    }
+  },
+
+  "assembly": {
+    "create-assembly": "Nuevo montaje",
+    "id": "Identificador",
+    "title": "Título",
+    "tag": "Tag",
+    "type": "Tipo",
+    "display": "Exhibición",
+    "public": "Pública",
+    "private": "Privada",
+    "printer": "Impresora",
+    "theme": "Tema",
+    "status": "Estado",
+    "automatic": "Automática",
+    "normal": "Normal",
+
+    "search": "Busque por nombre...",
+
+    "all-types": "Todos los tipos",
+    "all-display": "Todas las exhibiciones",
+    "all-assemblies": "Todos los montajes",
+
+    "placeholder": {
+      "title": "Ej: Montaje de trattoria",
+      "tag": "montaje_trattoria",
+      "select": "Seleccione un montaje",
+      "printer": "Seleccione la impresora",
+      "theme": "Seleccione un tema"
+    },
+
+    "form-errors": {
+      "titulo": "El nombre real debe contener al menos 2 caracteres.",
+      "tag": "Informe la tag de la ubicación.",
+      "descricao": "El alias debe contener al menos 2 caracteres.",
+      "themaId": "¿Cuál es el tema de esta ubicación de montaje?"
+    },
+
+    "automatic-title": "Montaje automático",
+    "automatic-description": "Esta etapa se completará automáticamente.",
+
+    "private-title": "Exhibición privada",
+    "private-description": "No se mostrará en los paneles públicos.",
+
+    "registration": {
+      "title": "Registro de montaje",
+      "description": "Ingrese la información de la ubicación de montaje.",
+      "create-button": "Registrar",
+      "success": "¡Ubicación de montaje creada con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar montaje",
+      "description": "Ajuste la información de la ubicación de montaje.",
+      "success": "¡Ubicación de montaje editada con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La ubicación de montaje será desactivada y no estará disponible para uso.",
+      "success": "¡Ubicación de montaje eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar montaje?",
+      "description": "El montaje se reactivará y estará disponible para su uso.",
+      "success": "¡Montaje reactivado con éxito!"
+    },
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta ubicación de montaje.",
+      "suffix": "el lugar de montaje"
+    }
+  },
+
+  "delivery": {
+    "create-delivery": "Nueva entrega",
+    "id": "Identificador",
+    "title": "Título",
+    "tag": "Tag",
+    "type": "Tipo",
+    "display": "Exibición",
+    "public": "Pública",
+    "private": "Privada",
+    "printer": "Impresora",
+    "theme": "Tema",
+    "status": "Estado",
+    "grouped": "Agrupada",
+    "normal": "Normal",
+
+    "search": "Busque por nombre...",
+
+    "all-types": "Todos los tipos",
+    "all-display": "Todas las exhibiciones",
+    "all-deliveries": "Todas las entregas",
+
+    "placeholder": {
+      "title": "Ej: Entrega de trattoria",
+      "tag": "Ej: entrega_trattoria",
+      "select": "Seleccione una entrega"
+    },
+
+    "form-errors": {
+      "tag": "Informe la tag de la ubicación.",
+      "descricao": "El nombre debe contener al menos 2 caracteres.",
+      "themaId": "¿Cuál es el tema de esta ubicación de entrega?"
+    },
+
+    "grouped-title": "Entrega agrupada",
+    "grouped-description": "Esta etapa se agrupará.",
+
+    "private-title": "Exhibición privada",
+    "private-description": "No se mostrará en los paneles públicos.",
+
+    "registration": {
+      "title": "Registro de entrega",
+      "description": "Ingrese la información de la ubicación de entrega.",
+      "create-button": "Registrar",
+      "success": "¡Ubicación de entrega creada con éxito!",
+
+      "form-errors": {
+        "nome": "El nombre real debe contener al menos 2 caracteres.",
+        "descricao": "El alias debe contener al menos 2 caracteres.",
+        "cardapioId": "¿Cuál es la carta de esta entrega?"
+      }
+    },
+
+    "edit": {
+      "title": "Editar entrega",
+      "description": "Ajuste las informaciones del lugar de entrega.",
+      "success": "¡Lugar de entrega editado con éxito!",
+
+      "form-errors": {
+        "nome": "El nombre real debe contener al menos 2 caracteres.",
+        "descricao": "El alias debe contener al menos 2 caracteres.",
+        "ativo": "Informe el estado del lugar de entrega."
+      }
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "El lugar de entrega será inativado y no estará disponible para uso.",
+      "success": "¡Lugar de entrega eliminado con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar entrega?",
+      "description": "La entrega se reactivará y estará disponible para su uso.",
+      "success": "¡Entrega reactivada con éxito!"
+    },
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta ubicación de entrega.",
+      "suffix": "el lugar de entrega"
+    }
+  },
+
+  "questions": {
+    "create-question": "Nueva pregunta",
+    "id": "Identificador",
+    "description": "Título",
+    "choices": "Opciones de selección",
+    "choices-concat": "De {{min}} a {{max}}",
+    "min-choices": "Mín. de elecciones",
+    "max-choices": "Máx. de elecciones",
+    "type": "Tipo de elección",
+    "options-quantity": "Cant. opciones",
+    "qnt-options_one": "{{count}} opción",
+    "qnt-options_other": "{{count}} opciones",
+    "single": "Única",
+    "multiple": "Múltiple",
+    "status": "Estado",
+
+    "search": "Busque por título...",
+
+    "all-types": "Todos los tipos",
+
+    "details": "Detalles de la pregunta",
+    "options": "Opciones de elección",
+    "add-option": "Agregar opción",
+    "option": {
+      "description": "Descripción",
+      "image": "Icono",
+      "product": "Producto vinculado",
+      "percent": "Porc. venta",
+
+      "placeholder": {
+        "description": "Ej: Penne",
+        "image": "Ej: penne.png",
+        "product": "Busque por código de automatización",
+        "percent": "0,0"
+      }
+    },
+
+    "select": {
+      "empty": "No se encontraron opciones",
+      "placeholder": "Seleccione una pregunta",
+      "search": "Buscar pregunta..."
+    },
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta pregunta.",
+      "suffix": "la pregunta"
+    },
+
+    "placeholder": {
+      "description": "Ej: ¿Qué tipo de pasta?"
+    },
+
+    "form-errors": {
+      "descricao": "El título debe contener al menos 5 caracteres.",
+      "opcoes": "Se requieren al menos 2 opciones",
+      "percentual": "Obligatorio",
+      "percentual-min": "Mínimo 0.001%",
+      "percentual-max": "Máximo 100%",
+      "opcao-descricao": "Informe la descripción de la opción",
+      "percentual-soma-max": "La suma total de los porcentajes no puede superar el 100%",
+      "percentual-soma-max-multiselect": "La suma de los porcentajes multiplicada por el máximo de opciones no puede superar el 100%",
+      "percentual-soma-max-singleselect": "La suma de los porcentajes más altos según el número máximo de opciones no puede superar el 100%",
+      "min": "Mínimo 0",
+      "max": "Mínimo 1",
+      "max-excede-opcoes": "El número máximo de selecciones supera el número de opciones únicas."
+    },
+
+    "registration": {
+      "title": "Registro de pregunta",
+      "description": "Ingrese la información de la pregunta.",
+      "create-button": "Registrar pregunta",
+      "success": "¡Pregunta creada con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar pregunta",
+      "description": "Ajuste la información de la pregunta.",
+      "success": "¡Pregunta editada con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La pregunta será desactivada y no estará disponible para uso.",
+      "success": "¡Pregunta eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar pregunta?",
+      "description": "La pregunta se reactivará y estará disponible para su uso.",
+      "success": "¡Pregunta reactivada con éxito!"
+    }
+  },
+
+  "audit": {
+    "created": "creó",
+    "updated": "editó",
+    "disabled": "desactivó"
+  },
+
+  "products": {
+    "form-errors": {
+      "descricao-max": "La descripción personalizada debe contener como máximo 200 caracteres.",
+      "template-required": "Seleccione una plantilla",
+      "percentual-soma-max": "La suma de los porcentajes no puede superar el 100%",
+      "template": "Seleccione la plantilla",
+      "codigo": "Ingrese los códigos"
+    },
+    "search": "Ej: Leche condensada",
+    "search_placeholder": "Busque por código, id o descripción...",
+    "search_input_placeholder": "Escriba para buscar...",
+    "search_description_placeholder": "Busque por descripción...",
+    "searching": "Buscando productos...",
+    "no_products_found": "Ningún producto encontrado.",
+    "type_to_search": "Escriba algo para buscar.",
+    "results": "Productos",
+    "code_label": "Cód: {{code}}",
+    "code": "Código",
+    "dialog": {
+      "empty_title": "Ningún producto vinculado",
+      "empty_description": "Esta plantilla no tiene productos asociados hasta el momento.",
+      "error_title": "Error al cargar productos",
+      "error_description": "No se pudieron cargar los productos de esta plantilla.",
+      "try_again": "Intentar nuevamente"
+    },
+
+    "fuel": "Combustible",
+    "kit": "Kit",
+
+    "add": "Adicionales",
+    "info": "Información",
+    "description": "Descripción",
+    "description-description": "Personalice la descripción del producto en el menú.",
+    "priority": {
+      "title": "Prioridad",
+      "description": "Defina la prioridad de producción de este producto.",
+      "values": {
+        "SEM_PRIORIDADE": "Sin prioridad",
+        "BAIXA_PRIORIDADE": "Baja prioridad",
+        "MEDIA_PRIORIDADE": "Media prioridad",
+        "ALTA_PRIORIDADE": "Alta prioridad"
+      }
+    },
+    "preparation": {
+      "title": "Preparación",
+      "description": "Defina el orden de preparación de este producto.",
+      "values": {
+        "ULTIMO": "Último",
+        "PRIMEIRO": "Primero"
+      }
+    },
+    "template": {
+      "title": "Plantilla",
+      "description": "Defina la plantilla utilizada en este producto."
+    },
+
+    "placeholder": {
+      "priority": "Seleccione la prioridad",
+      "preparation": "Seleccione la preparación",
+      "template": "Seleccione la plantilla",
+      "description": "Descripción personalizada del producto."
+    },
+
+    "questions": {
+      "percent": "Porcentaje",
+      "add-button": "Agregar pregunta",
+      "max-limit-warning": "¡Límite máximo de 20 preguntas alcanzado!"
+    },
+
+    "save": {
+      "success": "¡Producto guardado con éxito!",
+      "error": "Error al guardar el producto"
+    },
+    "bulk-template": {
+      "button": "Aplicar plantilla en masa",
+      "title": "Aplicar plantilla en masa",
+      "description": "Seleccione un archivo CSV con la lista de códigos de productos y defina la configuración para aplicar la plantilla en masa.",
+      "template": "Plantilla",
+      "prioridade": "Prioridad",
+      "preparo": "Preparación",
+      "csv-file": "Archivo CSV",
+      "csv-file-description": "Seleccione el archivo .csv que contiene los códigos de los productos.",
+      "csv-file-placeholder": "Seleccionar archivo .csv...",
+      "success": "¡Plantilla aplicada en masa con éxito!",
+      "error": "Error al aplicar la plantilla en masa.",
+      "invalid-csv": "El archivo CSV no contiene números válidos.",
+      "no-codes": "Ningún código de producto identificado en el archivo.",
+      "select-template": "Seleccione una plantilla...",
+      "remove-and-import-other": "Eliminar e importar otro",
+      "codes-list": "Códigos importados",
+      "code-type": {
+        "title": "Tipo de código en el CSV",
+        "description": "Defina el tipo de código que está listado en el archivo CSV.",
+        "values": {
+          "CODIGO_INTERNO": "Código interno",
+          "CODIGO_AUTOMACAO": "Código de automatización"
+        }
+      },
+      "overwrite": {
+        "title": "Sobrescribir existentes",
+        "description": "Reemplaza la configuración de los productos que ya tienen una plantilla definida."
+      },
+      "result-title": "Procesamiento completado",
+      "result-description": "La plantilla se aplicó en masa a los productos identificados. Consulte el resumen del procesamiento:",
+      "total-received": "Recibidos",
+      "received-desc": "Total de códigos identificados en el archivo CSV.",
+      "total-created": "Creados",
+      "created-desc": "Nuevos productos configurados con la plantilla.",
+      "total-updated": "Actualizados",
+      "updated-desc": "Productos que tuvieron sus configuraciones actualizadas.",
+      "total-ignored": "Ignorados",
+      "ignored-desc": "Productos existentes que fueron ignorados (no sobrescritos).",
+      "not-found-codes": "Códigos no encontrados",
+      "not-found-desc": "Códigos listados en el CSV que no existen en la base de datos.",
+      "ignored-existing-codes": "Códigos existentes ignorados",
+      "ignored-existing-desc": "Productos que ya existían y se mantuvieron sin cambios.",
+      "finish-button": "Finalizar"
+    }
+  },
+
+  "templates": {
+    "create-template": "Nueva plantilla",
+    "id": "Identificador",
+    "tag": "Tag",
+    "title": "Título",
+    "production-place": "Cocina",
+    "assembly-place": "Montaje",
+    "delivery-place": "Entrega",
+    "default": "Predeterminado",
+
+    "search": "Busque aquí..",
+    "all-templates": "Todas las plantillas",
+
+    "advanced-filters": {
+      "title": "Filtros avanzados",
+      "description": "Refine su búsqueda.",
+      "button": "Filtros avanzados"
+    },
+
+    "form-errors": {
+      "tag": "La tag es obligatoria",
+      "titulo": "El título es obligatorio",
+      "cozinhaId": "La cocina es obligatoria",
+      "montagemId": "El montaje es obligatorio",
+      "localEntregaId": "La entrega es obligatoria"
+    },
+
+    "audit": {
+      "description": "Consulte la lista de modificaciones de esta plantilla.",
+      "suffix": "la plantilla"
+    },
+
+    "placeholder": {
+      "tag": "Ej: TRATTORIA_TEMPLATE",
+      "title": "Ej: plantilla de trattoria",
+      "select": "Seleccione una plantilla",
+      "production-place": "Seleccione la cocina",
+      "delivery-place": "Seleccione la entrega",
+      "assembly-place": "Seleccione el montaje"
+    },
+
+    "registration": {
+      "title": "Registro de plantilla",
+      "description": "Ingrese la información de la nueva plantilla.",
+      "create-button": "Registrar",
+      "success": "¡Plantilla creada con éxito!"
+    },
+
+    "edit": {
+      "title": "Editar plantilla",
+      "description": "Ajuste las informaciones de la plantilla.",
+      "success": "¡Plantilla editada con éxito!"
+    },
+
+    "delete": {
+      "title": "¿Realmente deseas eliminar?",
+      "description": "La plantilla será inativada y no estará disponible para uso.",
+      "success": "¡Plantilla eliminada con éxito!"
+    },
+
+    "reactivate": {
+      "title": "¿Reactivar plantilla?",
+      "description": "La plantilla se reactivará y estará disponible para su uso.",
+      "success": "¡Torniquete reactivado con éxito!"
+    },
+
+    "default-title": "Predeterminado",
+    "default-description": "Si está marcada, se usará como predeterminada"
+  },
+
+  "data": {
+    "storeId": "Tienda",
+    "companyId": "Compañía",
+    "id": "Identificador",
+    "numeroComanda": "Nº de comanda",
+    "numeroConsumo": "ID Consumo",
+    "codigoComanda": "Código",
+    "bloqueado": "Bloqueado",
+    "ativo": "Activo",
+    "false": "No",
+    "true": "Sí",
+    "name": "Nombre",
+    "titulo": "Título",
+    "descricao": "Descripción",
+    "tag": "Tag",
+    "numeroMesa": "Nº de mesa",
+    "impressora": "Impresora",
+    "thema": "Tema",
+    "oculta": "Exhibición privada",
+    "entregaAgrupada": "Entrega agrupada",
+    "obrigaImpressao": "Tiene impresión",
+    "producaoAutomatica": "Producción automática",
+    "horaAbertura": "Horario de apertura",
+    "horaFechamento": "Horario de cierre",
+    "address": "IP",
+    "port": "Puerto",
+    "codigoAutomacao": "Código",
+    "digitoId": "Dígito",
+    "seqEmbalagem": "Sec. Embalaje",
+    "preco": "Precio",
+    "produtoId": "Código interno",
+    "corPrimaria": "Color primario",
+    "botaoPrimario": "Botón primario",
+    "corSecundaria": "Color secundario",
+    "botaoSecundario": "Botón secundario",
+    "cozinha": "Cocina",
+    "montagem": "Montaje",
+    "localEntrega": "Entrega",
+    "padrao": "Predeterminado",
+    "type": "Tipo",
+    "status": "Estado",
+    "sequenceOfWeek": "Días de la semana",
+    "origem": "Origen",
+    "items": "Artículos",
+    "min": "Mínimo",
+    "max": "Máximo",
+    "opcoes": "Opciones",
+    "multiSelect": "Multi-selección"
+  },
+
+  "errors": {
+    "auth": {
+      "username": {
+        "required": "Ingresa el usuario.",
+        "max": "El usuario debe tener como máximo 40 caracteres."
+      },
+      "password": {
+        "required": "Ingresa la contraseña.",
+        "max": "La contraseña debe tener como máximo 40 caracteres."
+      },
+      "invalidCredentials": "Usuario o contraseña inválidos.",
+      "blocked": "Usuario bloqueado. Contacta al administrador."
+    },
+    "unexpected": "Ocurrió un error inesperado. Intenta nuevamente.",
+    "connection_failed": "No se pudo conectar al servidor."
+  },
+
+  "error": {
+    "product": {
+      "pergunta": {
+        "porcentagemTotalExcedida": "La suma total de los porcentajes no puede superar el 100%"
+      }
+    },
+    "montagem": {
+      "already": {
+        "deleted": "El montaje ya está desactivado."
+      }
+    },
+    "menu": {
+      "already": {
+        "blocked": "El menú ya está bloqueado."
+      }
+    }
+  },
+
+  "The login is not valid or incorrect!": "Usuario o contraseña inválidos.",
+  "Senha inválida": "Usuario o contraseña inválidos.",
+  "No message available": "Ocurrió un error inesperado."
+}

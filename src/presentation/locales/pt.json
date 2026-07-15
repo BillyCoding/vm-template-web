@@ -1,0 +1,130 @@
+{
+  "common": {
+    "account": "Conta",
+    "user": "Usuário",
+    "theme": "Tema",
+    "dark-mode": "Modo escuro",
+    "language": "Idioma",
+    "version": "Versão",
+    "stores": "Lojas",
+    "store": "Loja",
+    "filter": "Filtrar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "delete-permanent": "Excluir permanentemente",
+    "disable": "Desativar",
+    "reactivate": "Reativar",
+    "deleted": "Excluído",
+    "cancel": "Cancelar",
+    "loading": "Carregando...",
+    "optional": "Opcional",
+    "error": "Erro",
+    "try-again": "Tentar novamente",
+    "reload": "Recarregar",
+    "status": "Status",
+    "active": "Ativo",
+    "inactive": "Inativo",
+    "blocked": "Bloqueado",
+    "all-status": "Todos os status",
+    "save-updates": "Salvar alterações",
+    "save": "Salvar",
+    "apply": "Aplicar",
+    "close": "Fechar",
+    "printer-none": "Sem impressão",
+    "audit": "Auditoria",
+    "empty": "Vazio",
+    "developed-by": "Desenvolvido por",
+    "services": "Serviços",
+    "service-ok": "Serviço conectado com sucesso.",
+    "service-loading": "Tentando conectar ao serviço.",
+    "service-error": "Não foi possível se conectar ao serviço.",
+    "server": "Servidor",
+    "yes": "Sim",
+    "no": "Não",
+    "none": "Nenhum",
+    "not-selected": "Não informado",
+    "not-printer": "Sem impressão",
+    "integration": {
+      "label": "Status de integração",
+      "all-status": "Todos",
+      "integrated": "Integrado",
+      "not-integrated": "Não integrado"
+    },
+    "buttons": {
+      "delete": "Excluir mesmo assim",
+      "inactivate": "Inativar",
+      "reactivate": "Reativar"
+    },
+    "form-errors": {
+      "companyId": "Compania não informada...",
+      "storeId": "Loja não informada..."
+    }
+  },
+  "welcome": {
+    "title": "Visual Template",
+    "description": "Gerencie seu negócio com agilidade: tudo conectado em um só lugar."
+  },
+  "table": {
+    "error": {
+      "title": "Ops! Algo deu errado...",
+      "description": "Houve um problema ao processar sua solicitação."
+    },
+    "empty": {
+      "title": "Ops! Não há nada aqui...",
+      "description": "Não há nada para visualizar agora, adicione novos dados para começar."
+    },
+    "select-all": "Selecionar todos da página",
+    "select-row": "Selecionar linha"
+  },
+  "pagination": {
+    "page": "Página",
+    "of": "de",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "errors": {
+      "load-table": "Ocorreu um erro ao carregar a tabela."
+    }
+  },
+  "sidebar": {
+    "open": "Abrir menu lateral",
+    "close": "Fechar menu lateral",
+    "home": "Início"
+  },
+  "auth": {
+    "login": {
+      "title": "Acesso ao painel",
+      "subtitle": "Preencha seus dados para acessar o painel",
+      "username": {
+        "label": "Usuário",
+        "placeholder": "Digite seu usuário"
+      },
+      "password": {
+        "label": "Senha",
+        "placeholder": "Digite sua senha"
+      },
+      "submit": "Entrar"
+    },
+    "logout": {
+      "title": "Sair"
+    }
+  },
+  "errors": {
+    "auth": {
+      "username": {
+        "required": "Informe o usuário.",
+        "max": "Usuário deve ter no máximo 40 caracteres."
+      },
+      "password": {
+        "required": "Informe a senha.",
+        "max": "Senha deve ter no máximo 40 caracteres."
+      },
+      "invalidCredentials": "Usuário ou senha inválidos.",
+      "blocked": "Usuário bloqueado. Procure o administrador."
+    },
+    "unexpected": "Ocorreu um erro inesperado. Tente novamente.",
+    "connection_failed": "Não foi possível se conectar ao servidor."
+  },
+  "The login is not valid or incorrect!": "Usuário ou senha inválidos.",
+  "Senha inválida": "Usuário ou senha inválidos.",
+  "No message available": "Ocorreu um erro inesperado."
+}
