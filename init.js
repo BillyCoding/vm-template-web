@@ -1,12 +1,10 @@
 import fs from 'fs';
 import path from 'path';
 
-// O create-next-app já atualiza o package.json, então lemos o nome correto de lá
-const pkg = JSON.parse(fs.readFileSync('./package.json', 'utf8'));
-// Pega o nome da pasta onde o projeto está sendo criado
+// Captura o nome correto da pasta do novo projeto
 const projectName = path.basename(process.cwd());
 
-// Lista de arquivos onde você deseja fazer a substituição
+// 1. Lista de arquivos de texto para fazer a substituição do placeholder {{PROJECT_NAME}}
 const filesToUpdate = [
   './docker-compose.yml',
   './docker-manage.sh',
@@ -20,17 +18,31 @@ const filesToUpdate = [
 filesToUpdate.forEach((filePath) => {
   if (fs.existsSync(filePath)) {
     let content = fs.readFileSync(filePath, 'utf8');
-    // Substitui todas as ocorrências de {{PROJECT_NAME}} pelo nome real
     content = content.replace(/\{\{PROJECT_NAME\}\}/g, projectName);
     fs.writeFileSync(filePath, content, 'utf8');
   }
 });
 
-// Remove o próprio script de inicialização para não poluir o projeto final
-fs.unlinkSync(import.meta.filename || './init.js');
+// 2. Atualiza e limpa o package.json de forma segura
+if (fs.existsSync('./package.json')) {
+  const pkg = JSON.parse(fs.readFileSync('./package.json', 'utf8'));
 
-// Remove o script "init" do package.json para limpar tudo
-pkg.scripts.init = undefined;
-fs.writeFileSync('./package.json', JSON.stringify(pkg, null, 2), 'utf8');
+  // Força o nome do pacote a ser o nome correto do novo projeto
+  pkg.name = projectName;
 
-console.log(`✨ Projeto personalizado com o nome: ${projectName}!`);
+  // Remove o script postinstall para não rodar novamente no futuro
+  if (pkg.scripts) {
+    delete pkg.scripts.postinstall;
+  }
+
+  fs.writeFileSync('./package.json', JSON.stringify(pkg, null, 2), 'utf8');
+}
+
+// 3. Remove o próprio script init.js para não deixar rastros no projeto final
+try {
+  fs.unlinkSync(import.meta.filename || './init.js');
+} catch (error) {
+  // Ignora se não conseguir deletar o próprio arquivo em sistemas específicos
+}
+
+console.log(`\n✨ Projeto personalizado com o nome: ${projectName}!\n`);
