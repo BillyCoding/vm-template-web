@@ -2,7 +2,8 @@ import fs from 'fs';
 
 // O create-next-app já atualiza o package.json, então lemos o nome correto de lá
 const pkg = JSON.parse(fs.readFileSync('./package.json', 'utf8'));
-const projectName = pkg.name;
+// Pega o nome da pasta onde o projeto está sendo criado
+const projectName = path.basename(process.cwd());
 
 // Lista de arquivos onde você deseja fazer a substituição
 const filesToUpdate = [
