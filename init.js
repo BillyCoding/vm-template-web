@@ -1,4 +1,5 @@
 import fs from 'fs';
+import path from 'path';
 
 // O create-next-app já atualiza o package.json, então lemos o nome correto de lá
 const pkg = JSON.parse(fs.readFileSync('./package.json', 'utf8'));
